@@ -18,9 +18,9 @@
   "name": "Mathematics Learning",
   "emoji": "📐",
   "accent": "#4fd1a5",
-  "version": "V.3.1",
-  "previous": "V.3.0",
-  "date": "2 November 2026",
+  "version": "V.3.1.0",
+  "previous": "V.3.0.0",
+  "date": "24 December 2026",
   "lead": "Big update: a whole new Adult Mode!",
   "changes": [
     "NEW!!! Adult Mode: press \"Switch to adult mode\" at the top of the home page",
@@ -31,7 +31,7 @@
   ],
   "earlier": [
     {
-      "version": "V.3.0",
+      "version": "V.3.0.0",
       "items": [
         "NEW!!! A 🏆 Quiz for every topic: 10 questions each time",
         "Every quiz is brand-new: the computer makes up fresh questions with new numbers, so there is nothing to memorise",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "version": "V.2.9",
+      "version": "V.2.9.0",
       "items": [
         "NEW!!! A brand-new Mathematics website: all 20 topics are now colourful, kid-friendly web pages",
         "A new home page with every topic in four groups: Foundations, Algebra, Geometry and Advanced",
@@ -54,13 +54,13 @@
       ]
     },
     {
-      "version": "V.2.8",
+      "version": "V.2.8.0",
       "items": [
         "NEW!!! This What's New pop-up: every update now tells you what changed"
       ]
     },
     {
-      "version": "V.2.7",
+      "version": "V.2.7.0",
       "items": [
         "All 20 lessons proofread: math slips, wording and references fixed",
         "Version number shown on the home page",
@@ -81,7 +81,7 @@
     var KEY = "whatsNew." + C.id;
     var force = /[?&#]whatsnew\b/i.test(location.search + location.hash);
     var seen = false;
-    try { seen = localStorage.getItem(KEY) === C.version; } catch (e) { /* storage blocked: just show it */ }
+    try { var old = localStorage.getItem(KEY); seen = old === C.version || old + ".0" === C.version; /* V.1.4 and V.1.4.0 are the same */ } catch (e) { /* storage blocked: just show it */ }
     if (seen && !force) return;
   } catch (e) { return; }
 

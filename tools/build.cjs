@@ -13,7 +13,7 @@
 const fs = require("fs"), path = require("path");
 
 const SITE = {};
-SITE.VERSION = 'V.3.1'; // tools/whats-new in the alanwang.info repo updates this line
+SITE.VERSION = 'V.3.1.0'; // tools/whats-new in the alanwang.info repo updates this line
 
 const ROOT = path.resolve(__dirname, "..");
 const T = JSON.parse(fs.readFileSync(path.join(__dirname, "topics.json"), "utf8"));
